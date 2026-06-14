@@ -52,7 +52,7 @@ def main():
         window.title('ThinkCompost')
         window.configure(fg_color='white')
         
-        bg=ImageTk.PhotoImage(file='moresunflowers.png')
+        bg=ImageTk.PhotoImage(file='assets/moresunflowers.png')
         window.bg=bg
         
         canvas=tk.Canvas(window, width=550, height=225, bd=0, relief='ridge', highlightthickness=0)
@@ -129,7 +129,7 @@ And join this crew which saves the world in its own little ways.
 
 
 
-            history=CTkImage(Image.open('history.png'), size=(35,35))
+            history=CTkImage(Image.open('assets/history.png'), size=(35,35))
             CTkLabel(window1, image=history, text='').pack(pady=5)
 
             labelx=CTkLabel(window1, text='Your Orders', font=('Arvo', 28),text_color='#444343')
@@ -198,7 +198,7 @@ And join this crew which saves the world in its own little ways.
 
 
 
-                    summary=CTkImage(Image.open('summary.png'), size=(35,35))
+                    summary=CTkImage(Image.open('assets/summary.png'), size=(35,35))
 
                     CTkLabel(pop, text='',image=summary,
                              text_color='#434343').pack(pady=4)
@@ -402,7 +402,7 @@ And join this crew which saves the world in its own little ways.
             window1.title('Receipt')
             window1.configure(fg_color='white')
 
-            invoice=CTkImage(Image.open('invoice.png'), size=(40,40))
+            invoice=CTkImage(Image.open('assets/invoice.png'), size=(40,40))
             CTkLabel(window1, image=invoice, text='').pack(pady=5)
 
             labelx=CTkLabel(window1, text='Your Order', font=('Arvo', 30), text_color='#0f0f0f')
@@ -497,7 +497,7 @@ And join this crew which saves the world in its own little ways.
         window.title('Save the World')
         window.configure(fg_color='white')
 
-        bg=ImageTk.PhotoImage(file='myworld.jpg')
+        bg=ImageTk.PhotoImage(file='assets/myworld.jpg')
         window.bg=bg
         
         canvas=tk.Canvas(window, width=650, height=140, bd=0, relief='ridge', highlightthickness=0)
@@ -510,8 +510,8 @@ And join this crew which saves the world in its own little ways.
 
         CTkLabel(frame1, text='', height=10).pack(pady=0)
 
-        shop=CTkImage(Image.open('cart.png'), size=(18,18))
-        box=CTkImage(Image.open('delivery.png'), size=(31,31))
+        shop=CTkImage(Image.open('assets/cart.png'), size=(18,18))
+        box=CTkImage(Image.open('assets/delivery.png'), size=(31,31))
 
         
         CTkLabel(frame0, text='').pack(pady=45)
@@ -530,8 +530,8 @@ And join this crew which saves the world in its own little ways.
         b2.pack(padx=3, pady=0)
         b1.pack(padx=3, pady=1)
 
-        call=Image.open('call.png')
-        mail=Image.open('mail.png')
+        call=Image.open('assets/call.png')
+        mail=Image.open('assets/mail.png')
 
         CTkLabel(frame1, text='').pack(pady=0.5)
         CTkLabel(frame0, text='').pack(pady=50)
@@ -652,7 +652,7 @@ And join this crew which saves the world in its own little ways.
             labels.append(0)
             CreateFrame(i)
             
-        checkout=CTkImage(Image.open('checkout.png'), size=(20,18))
+        checkout=CTkImage(Image.open('assets/checkout.png'), size=(20,18))
         order=CTkButton(frame, text='Checkout', font=('Arvo', 13), width=160,
                     corner_radius=10, fg_color='#72F7E1', text_color='white', hover_color='#6DEED8',
                     cursor='hand2', border_width=0, compound='right', command=receipt)
@@ -684,7 +684,7 @@ And join this crew which saves the world in its own little ways.
         window.title('Alchemy')
         window.configure(fg_color='white')
 
-        bg=ImageTk.PhotoImage(file='newspaper.jpg')
+        bg=ImageTk.PhotoImage(file='assets/newspaper.jpg')
         window.bg=bg
 
         window.lift()
@@ -780,7 +780,7 @@ Calculate the exact exchange rate, from paper to currency, and order a pickup.''
         window.geometry('400x400')
         window.title('User Information')
 
-        bg=ImageTk.PhotoImage(file='red.jpg')
+        bg=ImageTk.PhotoImage(file='assets/red.jpg')
         window.bg=bg
         
         canvas=tk.Canvas(window, width=400, height=65, bd=0, relief='ridge', highlightthickness=0)
@@ -791,7 +791,7 @@ Calculate the exact exchange rate, from paper to currency, and order a pickup.''
         frame=CTkFrame(window,fg_color='white', corner_radius=0)
         frame.pack(expand=True, fill='both')
 
-        location=Image.open('location.png')
+        location=Image.open('assets/location.png')
         CTkLabel(frame, text='').pack(pady=3)
 
         label=CTkLabel(frame, text=' Your Address', image=CTkImage(location, size=(15,15)),
@@ -810,7 +810,7 @@ Calculate the exact exchange rate, from paper to currency, and order a pickup.''
         corner_radius=5, text_color='black', width=300, border_color='#8C7FFF', border_width=1)
         entry2.pack(pady=5)
 
-        more=Image.open('plus.png')
+        more=Image.open('assets/plus.png')
 
         address=CTkButton(frame, text='Add', image=CTkImage(more, size=(15,15)), font=('Arvo', 12),
                          corner_radius=10, fg_color='#FFF9EB', hover_color='#FAFFD2', text_color='black',
@@ -865,7 +865,7 @@ Calculate the exact exchange rate, from paper to currency, and order a pickup.''
         window.geometry('550x550')
         window.title('Wasted Away')
 
-        bg=ImageTk.PhotoImage(file='yellow.jpg')
+        bg=ImageTk.PhotoImage(file='assets/yellow.jpg')
         window.bg=bg
         
         canvas=tk.Canvas(window, width=550, height=120, bd=0, relief='ridge', highlightthickness=0)
@@ -917,7 +917,7 @@ terrible). ''', font=('Goudy Old Style', 14), text_color='#838383', justify= 'le
         frame=CTkScrollableFrame(window,fg_color='#FEFFF4')
         frame.pack(expand=True, fill='both', padx=10,pady=7)
 
-        truck=Image.open('truck.png')
+        truck=Image.open('assets/truck.png')
         CTkLabel(frame, image=CTkImage(truck, size=(40,40)),text='').pack(pady=2)
 
 
@@ -1006,7 +1006,7 @@ continue saving the world.\n But you can choose to contribute further. For the w
     label1.destroy()
     label2.destroy()
     
-    bg=ImageTk.PhotoImage(file='be gone.png')
+    bg=ImageTk.PhotoImage(file='assets/be gone.png')
     root.bg=bg
     
     canvas=tk.Canvas(root, width=750, height=220, bd=0, relief='ridge', highlightthickness=0)
@@ -1018,7 +1018,7 @@ continue saving the world.\n But you can choose to contribute further. For the w
     frame0=CTkFrame(root,fg_color='white', height=25, corner_radius=0)
     frame0.pack(side='top', fill='x')
 
-    time=Image.open('time.png')
+    time=Image.open('assets/time.png')
 
     
     sched=CTkButton(frame0, image=CTkImage(time, size=(14,14)), fg_color='transparent',
@@ -1032,7 +1032,7 @@ continue saving the world.\n But you can choose to contribute further. For the w
     label.pack(side='right')
 
 
-    plus=Image.open('plus.png')
+    plus=Image.open('assets/plus.png')
 
 
     add=CTkButton(frame0, image=CTkImage(plus, size=(13,13)), fg_color='transparent',
@@ -1048,7 +1048,7 @@ continue saving the world.\n But you can choose to contribute further. For the w
     frame=CTkScrollableFrame(root, fg_color='white')
     frame.pack(expand=True, fill='both', side='top')
 
-    image=Image.open('better leaf.png') 
+    image=Image.open('assets/better leaf.png') 
 
 
     label=CTkLabel(frame, text='The Future is Green ', image=CTkImage(image, size=(30,30)),
@@ -1188,7 +1188,7 @@ freshwater_inititiaves/living_european_rivers_initiative/rivers_unlocked/whats_w
         home()
         
 
-    exits=Image.open('exit.png')
+    exits=Image.open('assets/exit.png')
 
     logout=CTkButton(frame1, text='SIGN OUT', image=CTkImage(exits, size=(15,15)), font=('Ubuntu', 12),
                      corner_radius=10, fg_color='white', hover_color='#FAFFD2', text_color='black',
@@ -1196,7 +1196,7 @@ freshwater_inititiaves/living_european_rivers_initiative/rivers_unlocked/whats_w
 
         
 
-    time=Image.open('time.png')
+    time=Image.open('assets/time.png')
     
     CTkLabel(frame1, text='', height=0.1, width=0).pack(pady=0.1, side='bottom')
     
@@ -1283,7 +1283,7 @@ def home():
         root.geometry('750x500')
         root.configure(fg_color='white')
 
-        bg=ImageTk.PhotoImage(file='tress.png')
+        bg=ImageTk.PhotoImage(file='assets/tress.png')
         root.bg=bg
         
         canvas=tk.Canvas(root, width=600, height=500, bd=0, relief='ridge', highlightthickness=0)
@@ -1306,7 +1306,7 @@ def home():
         CTkLabel(sinframe, text='').pack(pady=3)
 
 
-        login=Image.open('leaf.png')
+        login=Image.open('assets/leaf.png')
         label=CTkLabel(sinframe, text='', image=CTkImage(login, size=(50,50)), compound='left')
         label.pack(pady=15)
 
@@ -1319,7 +1319,7 @@ def home():
                     corner_radius=5, text_color='black', width=230, border_color='#8C7FFF', border_width=1, show='*')
         entry2.pack(pady=5)
 
-        finish=CTkButton(sinframe, text='', font=('Arvo', 13), image=CTkImage(Image.open('arrow.png'), size=(16,16)),
+        finish=CTkButton(sinframe, text='', font=('Arvo', 13), image=CTkImage(Image.open('assets/arrow.png'), size=(16,16)),
                      corner_radius=5, fg_color='#FEFFD2', hover_color='#FEFFC2', text_color='white',
                      cursor='hand2', command=blogin)
         
@@ -1340,13 +1340,13 @@ def home():
 
         
         
-    recycle=Image.open('D:\\Indisposed\\cycle.png')
+    recycle=Image.open('assets/cycle.png')
     b1=b1=CTkButton(frame, text='Sign In',image=CTkImage(recycle, size=(17,17)), font=('Arvo', 15),
                     corner_radius=12, fg_color='#FFD156', hover_color='#B3FF2D', text_color='white',
                     cursor='hand2', command=signin)
     b1.place(x=167, y=140)
 
-    earth=Image.open('earth.png')
+    earth=Image.open('assets/earth.png')
 
     b2=CTkButton(frame, text='Sign Up',image=CTkImage(earth, size=(17,17)), font=('Arvo', 15),
                  corner_radius=12, fg_color='#FF2020', hover_color='#B3FF2D', text_color='white',
@@ -1400,7 +1400,7 @@ def signup():
     frame=CTkFrame(master=root, fg_color='white')
     frame.pack(padx=0, pady=0, fill='both', expand=True)
 
-    user=Image.open('user.png')
+    user=Image.open('assets/user.png')
     
 
     label=CTkLabel(frame, text=" User Information", image=CTkImage(user, size=(13,13)), font=('Arvo', 15), text_color='black', compound='left')
@@ -1433,14 +1433,14 @@ def signup():
                     text_color='#6D6D6D', width=250, border_color='#8C7FFF', border_width=1)
     entry3.pack(padx=5, pady=3)
 
-    check=Image.open('signup.png')
+    check=Image.open('assets/signup.png')
     
     finish=CTkButton(frame, text='', image=CTkImage(check, size=(15,15)), font=('Arvo', 13),
                      corner_radius=6, width=80, fg_color='#5CFAFA', hover_color='#B3FF2D', text_color='white',
                      cursor='hand2', command=finish)
     finish.pack(padx=5, pady=17)
 
-    globe=Image.open('globe.jpg')
+    globe=Image.open('assets/globe.jpg')
     CTkLabel(frame, text='', image=CTkImage(globe, size=(100,100))).pack()
 
     
